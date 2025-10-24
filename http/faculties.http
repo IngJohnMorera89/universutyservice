@@ -1,0 +1,13 @@
+###
+
+GET http://localhost:8080/api/faculties
+
+###
+POST http://localhost:8080/api/faculties
+Content-Type: application/json
+
+{
+    "code" : 1,
+    "name" : "Ingenierías",
+    "addres" : "carrera 1 # 2 -26"
+}
